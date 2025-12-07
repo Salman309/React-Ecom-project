@@ -1,0 +1,39 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 32px;
+  color: #0b132b;
+  margin-bottom: 25px;
+}
+
+
+.dashboard-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  border-left: 6px solid #5bc0be;
+  font-size: 17px;
+}
+
+.dashboard-card h2 {
+  margin-bottom: 15px;
+  color: #0b132b;
+}
+
+.dashboard-card p {
+  margin: 8px 0;
+}
+
+
+.dashboard-note {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #3a3a3a;
+}
